@@ -1,0 +1,173 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.logo a{
+    text-decoration: none;
+    color: black;
+}
+.logo span{
+    font-weight: 600;
+    font-family: "Bitcount Ink", system-ui;
+    font-size: 20px;
+    color: black;
+}
+.nav_bar{
+    margin: 1.5rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+.search_btn{
+    background-color: black;
+    color: white;
+    padding: 0.5rem 3rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+.dropbtn {
+    /* background-color: black; */
+    color: black;
+    /* padding: 10px; */
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+}
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.dropdown-content a{
+    color: black;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+}
+.dropdown-content a:hover{
+    background-color: #f1f1f1;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.dropdown:hover .dropbtn {
+    background-color: #0000;
+}
+
+.links{
+    display: flex;
+    gap: 1rem;
+}
+.nav_links ul{
+    list-style: none;
+}
+.links a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+.links a:hover{
+    background-color: black;
+    color: white;
+    transition: 0.5s ease;
+    padding: 5px;
+    border-radius: 10px;
+}
+.section_content {
+    background-image: url('images/nav_img.jpg');
+    text-align: center;
+    padding: 10% 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 1.5rem;
+}
+
+.section_content p{
+    padding: 1.5rem;
+}
+.section_content h1 {
+    font-size: 2.5rem;
+}
+.section_content button {
+    background-color: black;
+    color: white;
+    padding: 0.5rem 3rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.grid_container {
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 15px;
+    padding: 1.5rem;
+
+}
+.container{
+    position: relative;
+    margin: 1.5rem 1.5rem;
+    text-align: left;
+}
+.container img {
+    height: 100vh;
+    width: 100%;
+}
+
+.head {
+    padding-top: 50%;
+
+}
+.container1_btn{
+    margin-top: 1.5rem;
+}
+.btn {
+    display: flex;
+    gap: 15px;
+}
+.btn button {
+    background-color: black;
+    color: white;
+    padding: 0.5rem 3rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    align-items: center;
+}
+.section_3 {
+    background-image: url('images/background\ vase.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 15% 0;
+    text-align: center;
+}
+.content_btn2 {
+    margin-top: 5%;
+}
+.content_btn2 button {
+    background-color: black;
+    color: white;
+    padding: 0.5rem 3rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.container_content {
+    padding-top: 50%;
+}
+.paragraph p{
+    font-size: 30px;
+    line-height: 30px;
+}
